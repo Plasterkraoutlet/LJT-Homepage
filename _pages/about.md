@@ -7,14 +7,16 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 # Junteng Liu
 
 I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology, and I graduated from Shanghai Jiao Tong University in June 2024.
 
 My research focuses on **natural language processing** and **machine learning**. My interests include **LLM reasoning and reinforcement learning**, **hallucination in vision-language models (VLMs)**, and **LLM truthfulness and interpretability**.
 
-- [CV](/cv/)
-- [Publications](/publications/)
+- [CV]({{ base_path }}/cv/)
+- [Publications]({{ base_path }}/publications/)
 - Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - GitHub: [Vicent0205](https://github.com/Vicent0205)
 - Google Scholar: [Junteng Liu](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
@@ -70,7 +72,7 @@ My research focuses on **natural language processing** and **machine learning**.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023).  
    Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
-See the [publications page](/publications/) for the collection listing.
+See the [publications page]({{ base_path }}/publications/) for the collection listing.
 
 ## Contact
 
