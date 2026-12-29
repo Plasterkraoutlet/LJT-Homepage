@@ -1,8 +1,0 @@
-name: Diagnostic Dispatch Test
-on:
-  workflow_dispatch:
-jobs:
-  hello:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "diagnostic workflow ran successfully"
